@@ -63,7 +63,30 @@ public class    Terminal {
         } else {
             System.out.println("produto não possui validade");
         }
+        System.out.println("|||||||||||||||||||||||||||||");
 
+       // double desconto = produto.calcularDesconto();
+        // System.out.println("preço final com desconto: " + desconto );
+
+        System.out.println("quantas unidades deseja comprar: ");
+        int qtd = entrada.nextInt();
+
+        double descontoPorQtd = produto.calcDescontoPorProduto(qtd);
+        System.out.println("preço final com desconto da quantidade de produtos: " + descontoPorQtd);
+
+        System.out.println("||||||||||||||||||||||||||||||||||||||||||");
+
+        System.out.println("deseja alterar o valor do produto?: ");
+        boolean simNao = entrada.nextBoolean();
+
+        if (simNao = true) {
+            System.out.println("digite o novo valor do produto");
+            double precoNovo = entrada.nextDouble();
+            produto.alterarPreco(precoNovo);
+            System.out.println("novo preço: " + produto.preco);
+        } else {
+            System.out.println("procedimento finalizado");
+        }
 
     }
 }
